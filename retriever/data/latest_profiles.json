@@ -13,14 +13,14 @@
       "division": 4,
       "score": 3310,
       "image": "https://api.mozambiquehe.re/assets/ranks/silver4.png",
-      "globalRankInt": 4738443
+      "globalRankInt": 4747208
     },
     "arenaRank": {
       "name": "Unranked",
       "division": 4,
       "image": "https://api.mozambiquehe.re/assets/ranks/unranked4.png"
     },
-    "collectedAtUtc": "20261129T050503Z"
+    "collectedAtUtc": "20261130T050635Z"
   },
   {
     "playerName": "the EPIC wig",
@@ -36,19 +36,19 @@
       "division": 3,
       "score": 6291,
       "image": "https://api.mozambiquehe.re/assets/ranks/gold3.png",
-      "globalRankInt": 3120123
+      "globalRankInt": 3129321
     },
     "arenaRank": {
       "name": "Unranked",
       "division": 4,
       "image": "https://api.mozambiquehe.re/assets/ranks/unranked4.png"
     },
-    "collectedAtUtc": "20261129T050503Z"
+    "collectedAtUtc": "20261130T050635Z"
   },
   {
     "playerName": "xtrippiex",
     "level": 148,
-    "totalKills": 758,
+    "totalKills": 761,
     "topLegend": {
       "name": "Pathfinder",
       "kills": 215,
@@ -57,16 +57,16 @@
     "rank": {
       "name": "Silver",
       "division": 2,
-      "score": 4065,
+      "score": 4054,
       "image": "https://api.mozambiquehe.re/assets/ranks/silver2.png",
-      "globalRankInt": 4292634
+      "globalRankInt": 4307013
     },
     "arenaRank": {
       "name": "Unranked",
       "division": 4,
       "image": "https://api.mozambiquehe.re/assets/ranks/unranked4.png"
     },
-    "collectedAtUtc": "20261129T050503Z"
+    "collectedAtUtc": "20261130T050635Z"
   },
   {
     "playerName": "KarlHavoc3067",
@@ -89,12 +89,12 @@
       "division": 4,
       "image": "https://api.mozambiquehe.re/assets/ranks/unranked4.png"
     },
-    "collectedAtUtc": "20261129T050503Z"
+    "collectedAtUtc": "20261130T050635Z"
   },
   {
     "playerName": "GOT2ONME6588",
     "level": 115,
-    "totalKills": 552,
+    "totalKills": 555,
     "topLegend": {
       "name": "Bangalore",
       "kills": 205,
@@ -103,15 +103,15 @@
     "rank": {
       "name": "Silver",
       "division": 1,
-      "score": 5460,
+      "score": 5427,
       "image": "https://api.mozambiquehe.re/assets/ranks/silver1.png",
-      "globalRankInt": 3651240
+      "globalRankInt": 3672580
     },
     "arenaRank": {
       "name": "Unranked",
       "division": 4,
       "image": "https://api.mozambiquehe.re/assets/ranks/unranked4.png"
     },
-    "collectedAtUtc": "20261129T050503Z"
+    "collectedAtUtc": "20261130T050635Z"
   }
 ]
