@@ -13,18 +13,18 @@
       "division": 4,
       "score": 3310,
       "image": "https://api.mozambiquehe.re/assets/ranks/silver4.png",
-      "globalRankInt": 4791591
+      "globalRankInt": 4801319
     },
     "arenaRank": {
       "name": "Unranked",
       "division": 4,
       "image": "https://api.mozambiquehe.re/assets/ranks/unranked4.png"
     },
-    "collectedAtUtc": "20261205T050457Z"
+    "collectedAtUtc": "20261206T050454Z"
   },
   {
     "playerName": "the EPIC wig",
-    "level": 78,
+    "level": 79,
     "totalKills": 3686,
     "topLegend": {
       "name": "Valkyrie",
@@ -36,14 +36,14 @@
       "division": 3,
       "score": 6529,
       "image": "https://api.mozambiquehe.re/assets/ranks/gold3.png",
-      "globalRankInt": 3025490
+      "globalRankInt": 3035139
     },
     "arenaRank": {
       "name": "Unranked",
       "division": 4,
       "image": "https://api.mozambiquehe.re/assets/ranks/unranked4.png"
     },
-    "collectedAtUtc": "20261205T050457Z"
+    "collectedAtUtc": "20261206T050454Z"
   },
   {
     "playerName": "xtrippiex",
@@ -59,14 +59,14 @@
       "division": 2,
       "score": 4406,
       "image": "https://api.mozambiquehe.re/assets/ranks/silver2.png",
-      "globalRankInt": 4171950
+      "globalRankInt": 4181065
     },
     "arenaRank": {
       "name": "Unranked",
       "division": 4,
       "image": "https://api.mozambiquehe.re/assets/ranks/unranked4.png"
     },
-    "collectedAtUtc": "20261205T050457Z"
+    "collectedAtUtc": "20261206T050454Z"
   },
   {
     "playerName": "KarlHavoc3067",
@@ -89,12 +89,12 @@
       "division": 4,
       "image": "https://api.mozambiquehe.re/assets/ranks/unranked4.png"
     },
-    "collectedAtUtc": "20261205T050457Z"
+    "collectedAtUtc": "20261206T050454Z"
   },
   {
     "playerName": "GOT2ONME6588",
-    "level": 118,
-    "totalKills": 562,
+    "level": 119,
+    "totalKills": 564,
     "topLegend": {
       "name": "Bangalore",
       "kills": 205,
@@ -105,13 +105,13 @@
       "division": 4,
       "score": 6029,
       "image": "https://api.mozambiquehe.re/assets/ranks/gold4.png",
-      "globalRankInt": 3342654
+      "globalRankInt": 3352232
     },
     "arenaRank": {
       "name": "Unranked",
       "division": 4,
       "image": "https://api.mozambiquehe.re/assets/ranks/unranked4.png"
     },
-    "collectedAtUtc": "20261205T050457Z"
+    "collectedAtUtc": "20261206T050454Z"
   }
 ]
