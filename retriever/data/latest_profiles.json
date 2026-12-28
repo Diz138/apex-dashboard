@@ -13,14 +13,14 @@
       "division": 3,
       "score": 3763,
       "image": "https://api.mozambiquehe.re/assets/ranks/silver3.png",
-      "globalRankInt": 4660551
+      "globalRankInt": 4667251
     },
     "arenaRank": {
       "name": "Unranked",
       "division": 4,
       "image": "https://api.mozambiquehe.re/assets/ranks/unranked4.png"
     },
-    "collectedAtUtc": "20261227T050420Z"
+    "collectedAtUtc": "20261228T050539Z"
   },
   {
     "playerName": "the EPIC wig",
@@ -36,14 +36,14 @@
       "division": 3,
       "score": 6972,
       "image": "https://api.mozambiquehe.re/assets/ranks/gold3.png",
-      "globalRankInt": 2913118
+      "globalRankInt": 2918803
     },
     "arenaRank": {
       "name": "Unranked",
       "division": 4,
       "image": "https://api.mozambiquehe.re/assets/ranks/unranked4.png"
     },
-    "collectedAtUtc": "20261227T050420Z"
+    "collectedAtUtc": "20261228T050539Z"
   },
   {
     "playerName": "xtrippiex",
@@ -57,16 +57,16 @@
     "rank": {
       "name": "Gold",
       "division": 3,
-      "score": 6529,
+      "score": 6476,
       "image": "https://api.mozambiquehe.re/assets/ranks/gold3.png",
-      "globalRankInt": 3150744
+      "globalRankInt": 3188215
     },
     "arenaRank": {
       "name": "Unranked",
       "division": 4,
       "image": "https://api.mozambiquehe.re/assets/ranks/unranked4.png"
     },
-    "collectedAtUtc": "20261227T050420Z"
+    "collectedAtUtc": "20261228T050539Z"
   },
   {
     "playerName": "KarlHavoc3067",
@@ -89,7 +89,7 @@
       "division": 4,
       "image": "https://api.mozambiquehe.re/assets/ranks/unranked4.png"
     },
-    "collectedAtUtc": "20261227T050420Z"
+    "collectedAtUtc": "20261228T050539Z"
   },
   {
     "playerName": "GOT2ONME6588",
@@ -105,13 +105,13 @@
       "division": 3,
       "score": 6425,
       "image": "https://api.mozambiquehe.re/assets/ranks/gold3.png",
-      "globalRankInt": 3212353
+      "globalRankInt": 3218568
     },
     "arenaRank": {
       "name": "Unranked",
       "division": 4,
       "image": "https://api.mozambiquehe.re/assets/ranks/unranked4.png"
     },
-    "collectedAtUtc": "20261227T050420Z"
+    "collectedAtUtc": "20261228T050539Z"
   }
 ]
