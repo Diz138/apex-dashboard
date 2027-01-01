@@ -13,19 +13,19 @@
       "division": 3,
       "score": 3763,
       "image": "https://api.mozambiquehe.re/assets/ranks/silver3.png",
-      "globalRankInt": 4688560
+      "globalRankInt": 4695353
     },
     "arenaRank": {
       "name": "Unranked",
       "division": 4,
       "image": "https://api.mozambiquehe.re/assets/ranks/unranked4.png"
     },
-    "collectedAtUtc": "20261231T050451Z"
+    "collectedAtUtc": "20270101T050510Z"
   },
   {
     "playerName": "the EPIC wig",
-    "level": 96,
-    "totalKills": 3686,
+    "level": 97,
+    "totalKills": 3770,
     "topLegend": {
       "name": "Valkyrie",
       "kills": 1479,
@@ -34,16 +34,16 @@
     "rank": {
       "name": "Gold",
       "division": 3,
-      "score": 6972,
+      "score": 6846,
       "image": "https://api.mozambiquehe.re/assets/ranks/gold3.png",
-      "globalRankInt": 2937136
+      "globalRankInt": 3007189
     },
     "arenaRank": {
       "name": "Unranked",
       "division": 4,
       "image": "https://api.mozambiquehe.re/assets/ranks/unranked4.png"
     },
-    "collectedAtUtc": "20261231T050451Z"
+    "collectedAtUtc": "20270101T050510Z"
   },
   {
     "playerName": "xtrippiex",
@@ -59,14 +59,14 @@
       "division": 2,
       "score": 7447,
       "image": "https://api.mozambiquehe.re/assets/ranks/gold2.png",
-      "globalRankInt": 2711829
+      "globalRankInt": 2718050
     },
     "arenaRank": {
       "name": "Unranked",
       "division": 4,
       "image": "https://api.mozambiquehe.re/assets/ranks/unranked4.png"
     },
-    "collectedAtUtc": "20261231T050451Z"
+    "collectedAtUtc": "20270101T050510Z"
   },
   {
     "playerName": "KarlHavoc3067",
@@ -89,12 +89,12 @@
       "division": 4,
       "image": "https://api.mozambiquehe.re/assets/ranks/unranked4.png"
     },
-    "collectedAtUtc": "20261231T050451Z"
+    "collectedAtUtc": "20270101T050510Z"
   },
   {
     "playerName": "GOT2ONME6588",
-    "level": 128,
-    "totalKills": 622,
+    "level": 129,
+    "totalKills": 629,
     "topLegend": {
       "name": "Bangalore",
       "kills": 218,
@@ -103,15 +103,15 @@
     "rank": {
       "name": "Gold",
       "division": 3,
-      "score": 6425,
+      "score": 6299,
       "image": "https://api.mozambiquehe.re/assets/ranks/gold3.png",
-      "globalRankInt": 3237747
+      "globalRankInt": 3322229
     },
     "arenaRank": {
       "name": "Unranked",
       "division": 4,
       "image": "https://api.mozambiquehe.re/assets/ranks/unranked4.png"
     },
-    "collectedAtUtc": "20261231T050451Z"
+    "collectedAtUtc": "20270101T050510Z"
   }
 ]
